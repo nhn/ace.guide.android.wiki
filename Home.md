@@ -1,4 +1,4 @@
-## AceCounter Plus SDK 가이드 입니다.
+## AceCounter Plus Android SDK 가이드 입니다.
 
 * [AceCounter Plus 소개](https://github.com/nhnent/ace.guide.android/wiki/00.AceCounter-Plus-%EC%86%8C%EA%B0%9C)
 * [설치 가이드](./01.설치-가이드) 
@@ -6,7 +6,7 @@
 * [릴리스 노트](./03.릴리스-노트) 
 * [FAQ](./99.FAQ) 
 
-## AceCounter Plus SDK 설치 정보
+## AceCounter Plus Android SDK 설치 정보
 * minSdkVersion : 14
 * targetSdkVersion : 26 (Oreo)
 
