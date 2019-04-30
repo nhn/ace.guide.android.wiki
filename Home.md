@@ -1,16 +1,16 @@
 ## SDK 가이드
 
-## native Android SDK 사용 가능 환경
+## 사용 가능 환경
 * minSdkVersion : 14 (ice cream sandwich)
 * targetSdkVersion : 28 (Oreo)
 
-## SDK 사용을 위한 방화벽 설정
+## 필요한 방화벽 설정
 다음 도메인에 대해 양방향 통신이 가능해야 합니다.
 * https://policy.acecounter.com
 * https://mbr.acecounter.com:10001
 * https://dnt.acecounter.com
 
-## 알립니다.
+## 알림
 ### 1. 구글 안드로이드 Oreo 강제 정책
 구글에서는 Android Oreo 사용을 강제 하고 있습니다.
 아래의 정책을 참고해주세요.
